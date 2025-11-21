@@ -1,0 +1,12 @@
+<div class="header mt-12" [class]="mainStyle">
+  <ng-content select="h1"></ng-content>
+  <div class="decore relative flex justify-center items-center my-4">
+    <div [class]="backStyle"
+      class="line relative inline-block px-6
+                before:content-[''] before:absolute before:w-[90px] before:h-[5px]  before:right-full before:top-1/2 before:-translate-y-1/2 before:mr-4
+                after:content-[''] after:absolute after:w-[90px] after:h-[5px]  after:left-full after:top-1/2 after:-translate-y-1/2 after:ml-4">
+      <i class="fa-solid fa-star text-2xl"></i>
+
+    </div>
+  </div>
+</div>

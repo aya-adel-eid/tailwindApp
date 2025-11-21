@@ -1,0 +1,6 @@
+::ng-deep h1 {
+  font-size: 40px;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-align: center;
+}

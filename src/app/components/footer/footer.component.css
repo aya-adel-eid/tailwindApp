@@ -1,0 +1,6 @@
+@reference "../../../styles.css";
+@layer components {
+  .link {
+    @apply size-8 rounded-full space-x-1 border border-white  text-center flex justify-center items-center;
+  }
+}

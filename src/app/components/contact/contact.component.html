@@ -1,0 +1,33 @@
+<section class="py-10 bg-white dark:bg-[#1e2939]">
+  <div class="container mx-auto">
+    <app-header [backStyle]="'protfoli_contactBackColor'" [mainStyle]="'protfoli_contactColor'">
+      <h1>conatct sectiont</h1>
+    </app-header>
+    <div class="conatact flex justify-center flex-col items-center">
+      <div class="relative w-1/2 py-5">
+        <input type="text" id="floating_filled" [(ngModel)]="userName" class="stylingInput" placeholder="UserName!" />
+        <label for="floating_filled" [class]="(userName.length>0?'styleTyping':'hidden')">UserName:</label>
+      </div>
+      <div class="relative w-1/2 py-5">
+        <input type="text" id="floating_filled" [(ngModel)]="userAge" class="stylingInput" placeholder="UserAge" />
+        <label for="floating_filled" [class]="(userAge.length>0?'styleTyping':'hidden')">UserAge:</label>
+      </div>
+      <div class="relative w-1/2 py-5">
+        <input type="text" id="floating_filled" [(ngModel)]="userEmail" class="stylingInput" placeholder="UserEmail" />
+        <label for="floating_filled" [class]="(userEmail.length>0?'styleTyping':'hidden')">UserEmail:</label>
+      </div>
+      <div class="relative w-1/2 py-5">
+        <input type="text" id="floating_filled" [(ngModel)]="userPassword" class="stylingInput"
+          placeholder="UserPassword" />
+        <label for="floating_filled" [class]="(userPassword.length>0?'styleTyping':'hidden')">UserPassword:</label>
+      </div>
+
+
+      <div class="w-1/2 flex justify-start">
+        <button class="mt-3 active-item text-white capitalize">Send Message</button>
+      </div>
+
+    </div>
+
+  </div>
+</section>

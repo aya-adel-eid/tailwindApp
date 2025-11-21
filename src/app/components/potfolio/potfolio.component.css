@@ -1,0 +1,6 @@
+@reference "../../../styles.css";
+@layer components {
+  .layer {
+    @apply absolute top-0 bottom-0 start-0 end-0 flex justify-center items-center bg-[#1abc9ce6] rounded-xl opacity-0 hover:opacity-100 transition-opacity duration-800 text-white;
+  }
+}

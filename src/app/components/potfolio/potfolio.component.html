@@ -1,0 +1,29 @@
+<section class="py-3.5 bg-white dark:bg-gray-400 px-5">
+  <div class="lightContainer fixed inset-0 bg-[#1261d05f] z-50 dark:bg-white/20 " [class.hidden]="isShowContaine"
+    (click)="closeLightCont()">
+    <div class="boxContainer h-screen flex justify-center  items-center my-6">
+      <img [src]="currentImage" class="w-1/2" (click)="stopClick($event)">
+    </div>
+  </div>
+  <div class="container mx-auto">
+    <app-header [backStyle]="'protfoli_contactBackColor'" [mainStyle]="'protfoli_contactColor'">
+      <h1>portfolio component</h1>
+    </app-header>
+    <div class="content py-3">
+      <div class="grid lg:grid-cols-3 md:grid-cols-2 gap-4 ">
+        @for (image of images; track $index) {
+
+        <div class="image relative overflow-hidden" (click)=" openLightConta($index)">
+          <img [src]="image" alt="" class="w-full rounded-xl ">
+          <div class="layer ">
+            <i class="fa-solid fa-plus fa-6x"></i>
+          </div>
+        </div>
+        }
+
+
+
+      </div>
+    </div>
+  </div>
+</section>
